@@ -3888,5 +3888,16 @@
         "date": "2026-11-14T02:27:38.012Z"
       }
     ]
+  },
+  {
+    "usuario": "Sunny111",
+    "password": "760109108",
+    "apodo": "Sunny",
+    "avatar": "Sunyyy",
+    "admin": false,
+    "premium": false,
+    "premium_expira": null,
+    "favoritos": [],
+    "descargas": []
   }
 ]
